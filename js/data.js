@@ -200,8 +200,8 @@ window.PORTFOLIO = {
           video: "assets/img/projects/measuring-cutting-mc/uji-jalan.mp4",
           poster: "assets/img/projects/measuring-cutting-mc/uji-jalan.jpg",
           caption: {
-            id: "Mesin berjalan otomatis: plat diumpankan masuk ke mesin dan dipotong sesuai panjang yang diatur.",
-            en: "The machine running in automatic mode: the plate strip is fed in and cut to the set length."
+            id: "Uji jalan di workshop: panjang potong diatur di counter, plat dari coil diumpankan masuk ke mesin, lalu keluar sudah terpotong.",
+            en: "Workshop test run: the cut length is set on the counter, the plate strip is fed in from the coil and comes out cut to length."
           }
         }
       ]
