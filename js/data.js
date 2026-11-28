@@ -177,6 +177,37 @@ window.PORTFOLIO = {
   projects: [
     {
       category: "electrical",
+      title: { id: "Sistem Kontrol Mesin Cutting / Measuring Plate", en: "Plate Cutting / Measuring Machine Control System" },
+      role: { id: "PLC Programmer & Panel Builder", en: "PLC Programmer & Panel Builder" },
+      year: "",
+      summary: {
+        id: "Sistem kontrol mesin cutting / measuring plate untuk klien manufaktur: plat diumpankan, diukur panjangnya, lalu dipotong otomatis.",
+        en: "Control system for a plate cutting / measuring machine for a manufacturing client: the plate strip is fed, measured to length and cut automatically."
+      },
+      tools: ["PLC", { id: "Panel Kontrol", en: "Control Panel" }, "Counter Omron H7CC", { id: "Pneumatik", en: "Pneumatics" }],
+      image: "assets/img/projects/measuring-cutting-mc/panel-operator.jpg",
+      imageCaption: {
+        id: "Panel operator: dua counter Omron H7CC, mode manual/auto, tombol start, reset, stop, dan home position, jog maju/mundur, kontrol manual silinder cutting dan feeding, emergency stop, serta buzzer.",
+        en: "The operator panel: two Omron H7CC counters, manual/auto mode, start, reset, stop and home position buttons, forward/reverse jog, manual controls for the cutting and feeding cylinders, an emergency stop and a buzzer."
+      },
+      work: [
+        { id: "Memilih komponen sistem kontrol", en: "Selected the control system components" },
+        { id: "Merakit panel kontrol dan panel operator", en: "Assembled the control panel and the operator panel" },
+        { id: "Membuat program PLC: mode manual/auto, home position, jog, dan kontrol silinder cutting & feeding", en: "Wrote the PLC program: manual/auto modes, home position, jog, and cutting & feeding cylinder control" }
+      ],
+      gallery: [
+        {
+          video: "assets/img/projects/measuring-cutting-mc/uji-jalan.mp4",
+          poster: "assets/img/projects/measuring-cutting-mc/uji-jalan.jpg",
+          caption: {
+            id: "Mesin berjalan otomatis: plat diumpankan masuk ke mesin dan dipotong sesuai panjang yang diatur.",
+            en: "The machine running in automatic mode: the plate strip is fed in and cut to the set length."
+          }
+        }
+      ]
+    },
+    {
+      category: "electrical",
       title: { id: "Sistem Kontrol Mesin Torque Check", en: "Torque Check Machine Control System" },
       role: { id: "PLC Programmer & Panel Builder", en: "PLC Programmer & Panel Builder" },
       year: "",
@@ -570,26 +601,6 @@ window.PORTFOLIO = {
           }
         }
       ]
-    },
-    // Belum ada foto, jadi ditaruh di bawah supaya kartu besar (project paling atas) memakai foto asli.
-    // Kalau fotonya sudah ada, boleh dipindah lagi ke urutan pertama.
-    {
-      category: "electrical",
-      title: { id: "Sistem Kontrol Mesin Cutting / Measuring Plate", en: "Plate Cutting / Measuring Machine Control System" },
-      role: { id: "PLC Programmer & Panel Builder", en: "PLC Programmer & Panel Builder" },
-      year: "",
-      summary: {
-        id: "Sistem kontrol untuk mesin cutting / measuring plate untuk klien manufaktur.",
-        en: "Control system for a plate cutting / measuring machine for a manufacturing client."
-      },
-      tools: ["PLC", { id: "Panel Kontrol", en: "Control Panel" }],
-      image: "assets/img/project-electrical.svg",        // belum ada dokumentasi: taruh fotonya di assets/img/projects/cutting-plate/
-      work: [
-        { id: "Memilih komponen sistem kontrol", en: "Selected the control system components" },
-        { id: "Merakit panel kontrol", en: "Assembled the control panel" },
-        { id: "Membuat program PLC", en: "Wrote the PLC program" }
-      ],
-      gallery: []
     },
     {
       category: "mechanical",
