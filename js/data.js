@@ -197,8 +197,8 @@ window.PORTFOLIO = {
       ],
       gallery: [
         {
-          video: "assets/img/projects/measuring-cutting-mc/uji-jalan.mp4",
-          poster: "assets/img/projects/measuring-cutting-mc/uji-jalan.jpg",
+          video: "assets/img/projects/measuring-cutting-mc/uji-workshop.mp4",
+          poster: "assets/img/projects/measuring-cutting-mc/uji-workshop.jpg",
           caption: {
             id: "Uji jalan di workshop: panjang potong diatur di counter, plat dari coil diumpankan masuk ke mesin, lalu keluar sudah terpotong.",
             en: "Workshop test run: the cut length is set on the counter, the plate strip is fed in from the coil and comes out cut to length."
